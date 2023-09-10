@@ -1,0 +1,1 @@
+All these documentations here have been adopted from original README file
