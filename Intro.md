@@ -27,3 +27,29 @@ and monitor the poll update via a go channel.
 
 ## Contributing
 If you have any tips or ideas, just let us now by submitting an ISSUE or join the discussion! We can't wait to hear from you! 🤩
+
+## Supporting
+If you like Telego and it has helped you to build your telegram bot easily 🫶🏼, then you can support it to get even better!
+You can support Telego by donating to the project or even giving it a star! Any kind of support is appreciated ❤️
+
+### Donating
+If you are from Iran you can use the link below to donate as much as you want :)
+
+And if you are from any other lovely place on globe, you can donate through crypto currency and use addresses below  :)
+
+-----
+
+#### Tron address :
+***TNethfLiZJifKsZE6WPwJUJckdbitXyD5B***
+
+-----
+
+#### BTC address :
+***bc1q9rnsmgzltfan4zjwjphd7fej4jmkd3gf40hgn9***
+
+-----
+
+#### DOGE address :
+***DMmLJddA8p4UucKW9HxosKRhqqVxZ4fNBt***
+
+-----
