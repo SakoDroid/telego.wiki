@@ -6,7 +6,12 @@
  ```
  Git needs to be installed on your computer.
 
- --------------------------------
+--------------------------------
+
+## Upgrading to v2
+Telego v2 is a ground breaking change in Telego. Many new features have been added and many methods declarations have been changed. Some methods have been completely deprecated. Please read the change log before upgrading to v2 and take extra caution while upgrading.
+
+---------------------------------
 
  ## Quick start
 
