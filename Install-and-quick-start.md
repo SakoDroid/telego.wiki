@@ -6,13 +6,15 @@
  ```
  Git needs to be installed on your computer.
 
---------------------------------
-
-## Upgrading to v2
-Telego v2 is a ground breaking change in Telego. Many new features have been added and many methods declarations have been changed. Some methods have been completely deprecated. Please read the change log before upgrading to v2 and take extra caution while upgrading.
+---------------------------------
+## ⚠️ Deprecation notice ⚠️
+All versions and releases before v2.0.0 (including v1.8.0) have been deprecated and are considered out of date. Please consider updating to [v2](https://github.com/SakoDroid/telego/tree/master/v2) ASAP.
 
 ---------------------------------
+## ✅ Upgrading to v2
+Telego [v2](https://github.com/SakoDroid/telego/tree/master/v2) is a ground breaking change in Telego. Many new features have been added and many methods declarations have been changed. Some methods have been completely deprecated. Please read the change log before upgrading to [v2](https://github.com/SakoDroid/telego/tree/master/v2) and take extra caution while upgrading.
 
+---------------------------------
  ## Quick start
 
  The following code creates a bot and starts receiving updates. If the update is a text message that contains "hi" the bot will respond "hi to you too!".
