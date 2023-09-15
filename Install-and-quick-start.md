@@ -2,7 +2,7 @@
 ## Installation
  Install the package into your [$GOPATH](https://github.com/golang/go/wiki/GOPATH "GOPATH") with the [go command](https://golang.org/cmd/go/ "go command") from terminal :
  ```bash
- $ go get -u github.com/SakoDroid/telego/v2@v2.0.0
+ $ go get -u github.com/SakoDroid/telego/v2@v2.1.0
  ```
  Git needs to be installed on your computer.
 
